@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSupport | Professional Student Learning Platform</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f5f7fb;
+      color: #2c2c2c;
+    }
+    header {
+      background: linear-gradient(90deg, #1a73e8, #0f4fc1);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2.2rem; }
+    header p { margin-top: 8px; opacity: 0.9; }
+    nav {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      text-decoration: none;
+      color: #1a73e8;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h2 { color: #1a73e8; margin-top: 0; }
+    ul { padding-left: 20px; }
+    button {
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    button:hover { background-color: #0f4fc1; }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+    }
+    footer {
+      background-color: #1a73e8;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Upper Bicutan National High School</h1>
+  <p>Grade 12 ABM Strand | Senior High School Educational Support Platform</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#resources">Resources</a>
+  <a href="#study">Study Tools</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="home" class="card">
+    <h2>Welcome to UBINHS – Grade 12 ABM Learning Hub</h2>
+    <p>This educational support website is designed specifically for <strong>Grade 12 students under the Accountancy, Business, and Management (ABM) strand</strong> of Upper Bicutan National High School. It provides subject-based learning resources, study tools, and academic support to help students succeed in their senior high school journey.</p>
+    <p>The platform can be accessed both online and offline and is developed as a student-centered academic project.</p>
+  </section>
+
+  <section id="resources" class="card">
+    <h2>Grade 12 ABM Subjects & Online Review Links</h2>
+    <ul>
+      <li><strong>Business Finance</strong> – Financial management and investment decisions<br>
+        🔗 <a href="https://www.deped.gov.ph/k-to-12/about/k-to-12-basic-education-curriculum/senior-high-school/" target="_blank">DepEd SHS Curriculum Guide</a>
+      </li><br>
+      <li><strong>Applied Economics</strong> – Supply & demand, market structures<br>
+        🔗 <a href="https://elibro.depedmarikina.ph/emodules_pages/emodules_learners_shs_1/emodules_learners_shs_applied" target="_blank">DepEd eLibRO Applied Economics Modules</a>
+      </li><br>
+      <li><strong>Business Ethics & Social Responsibility</strong> – Ethical decision-making<br>
+        🔗 <a href="https://sites.google.com/r3-1.deped.gov.ph/aimselib/learning-resource-materials/academics/abm" target="_blank">DepEd AIMS Learning Resources</a>
+      </li><br>
+      <li><strong>Entrepreneurship</strong> – Business planning & innovation<br>
+        🔗 <a href="https://www.youtube.com/results?search_query=entrepreneurship+abm+grade+12" target="_blank">Video Lessons (YouTube)</a>
+      </li><br>
+      <li><strong>Principles of Marketing</strong> – Marketing strategies & consumer behavior<br>
+        🔗 <a href="https://elibro.depedmarikina.ph" target="_blank">DepEd eLibRO Marketing Modules</a>
+      </li><br>
+      <li><strong>Organization & Management</strong> – Leadership & management functions<br>
+        🔗 <a href="https://www.studocu.com/ph/course/organization-and-management/" target="_blank">Online Notes & Reviewers</a>
+      </li><br>
+      <li><strong>English for Academic & Professional Purposes</strong> – Academic writing & presentations<br>
+        🔗 <a href="https://owl.purdue.edu" target="_blank">Purdue OWL Writing Guide</a>
+      </li><br>
+      <li><strong>Practical Research 2</strong> – Quantitative research & data analysis<br>
+        🔗 <a href="https://www.scribbr.com/methodology/quantitative-research/" target="_blank">Research Methods Guide</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="study" class="grid">
+    <div class="card">
+      <h2>Study Checklist</h2>
+      <input type="checkbox"> Review notes<br>
+      <input type="checkbox"> Do practice exercises<br>
+      <input type="checkbox"> Prepare for quizzes<br>
+      <input type="checkbox"> Read advance lessons
+    </div>
+
+    <div class="card">
+      <h2>Motivation Tool</h2>
+      <p id="quote">Click the button to get motivation.</p>
+      <button onclick="generateQuote()">Get Motivation</button>
+    </div>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>Contact & Feedback</h2>
+    <p>This platform is developed as a student academic project.</p>
+    <input type="text" id="name" placeholder="Your Name" />
+    <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+    <button onclick="submitMessage()">Submit</button>
+    <p id="status" class="hidden">Message submitted successfully.</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 EduSupport | Student Educational Project</p>
+</footer>
+
+<script>
+  const quotes = [
+    "Success starts with self-discipline.",
+    "Study now, achieve later.",
+    "Your education is your power.",
+    "Small progress is still progress.",
+    "Learning today builds your future."
+  ];
+
+  function generateQuote() {
+    const random = Math.floor(Math.random() * quotes.length);
+    document.getElementById("quote").innerText = quotes[random];
+  }
+
+  function submitMessage() {
+    const name = document.getElementById("name").value;
+    const message = document.getElementById("message").value;
+    if (name && message) {
+      document.getElementById("status").classList.remove("hidden");
+      document.getElementById("name").value = "";
+      document.getElementById("message").value = "";
+    } else {
+      alert("Please complete all fields.");
+    }
+  }
+</script>
+
+</body>
+</html>
